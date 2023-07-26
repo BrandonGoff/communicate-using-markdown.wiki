@@ -24,7 +24,7 @@ First, check out the [[What is a GitHub Project?]] page in this wiki to get an i
 
 Let's go there now and get familiar with how our project works before continuing...
 
-## What we will do today:
+### What we will do today:
 Now that you have a basic understanding of the concepts we will be learning about we are ready to get started! Make sure to check out (maybe leave this page up in another tab to reference while you work) the [[Overview]] page for a visual step-by-step breakdown of what to do when completing this course material. This will include the extra steps of how to put your work into the GitHub project to share your work, ask for help, and help others. 
 
 > Note: Because we will be using a project, we will not make a new repository as shown in the beginning of the course description on the ```<>Code``` tab. To get started follow the _Getting Started_ setup steps in the overview and jump right into following the instructions listed under _Step 1_. You will be following the overview when completing this as a group so do not be confused by following the instructions in the README under `<>Code` and ask questions (open issues) when you are unsure.  
