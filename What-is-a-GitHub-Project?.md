@@ -11,7 +11,7 @@ GitHub Projects is a project management tool in your repository that helps show 
 
 Once you gain access to a project you will see different areas on a "Board" with items in each area. To complete this course each participant will be assigned an item in the "Getting Started" area of the Markdown workshop project. Once you are finished reading the information in this wiki and have completed the setup steps shown in the overview you may move your item to the "In progress" area and begin following the steps listed in the rest of the overview diagram. 
 
-As you complete each step of this course you should be entering your work as a comment in your item. **Make sure to follow the item
+As you complete each step of this course you should be entering your work as a comment in your item. **Make sure to follow the overview diagram**, this will walk you through the same steps but allow us to work through the course together as a group. 
 
 
 
