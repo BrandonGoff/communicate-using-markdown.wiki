@@ -34,6 +34,7 @@ From here the website interprets what you want from the formatting surrounding w
 ## How do I do the Markdown things?
 
 This bar at the top of your text box in GitHub will load in a few basic outlines of markdown formatting for you to fill in with your own content. 
+
 ![image](https://github.com/BrandonGoff/communicate-using-markdown/assets/123105929/cd0deaeb-54cd-4ff0-80a2-8a20a7782954)
 
 This is no different from typing out the same characters yourself but while learning it is a useful tool that can help you understand the course material better. While completing the material still try and do your best to make things look the way you want before using these loadouts. It is good practice and will help you get better at markdown much faster as well as translate to a more familiar experience should you ever choose to explore the vast world of markdown later once you are done here. 
