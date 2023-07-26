@@ -37,6 +37,6 @@ This bar at the top of your text box in GitHub will load in a few basic outlines
 
 ![image](https://github.com/BrandonGoff/communicate-using-markdown/assets/123105929/cd0deaeb-54cd-4ff0-80a2-8a20a7782954)
 
-This is no different from typing out the same characters yourself but while learning it is a useful tool that can help you understand the course material better. While completing the material still try and do your best to make things look the way you want before using these loadouts. It is good practice and will help you get better at markdown much faster as well as translate to a more familiar experience should you ever choose to explore the vast world of markdown later once you are done here. 
+This is no different from typing out the same characters yourself. This is a useful tool that can help you understand the course material better. While completing the material still try and do your best to make things look the way you want before using these loadouts. It is good practice and will help you get better at markdown much faster as well as translate to a more familiar experience should you ever choose to explore the vast world of markdown later once you are done here. 
 
 ### 🌟 Once you are done reading this head back to the [[Home]] page and continue where you left off. 🌟 
