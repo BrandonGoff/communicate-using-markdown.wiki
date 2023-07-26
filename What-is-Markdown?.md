@@ -16,7 +16,20 @@ Imagine you are using Microsoft Word. There are many options built into Word tha
 - [ ] make
 - [ ] lists ...
 
-... that can make your work stand out and elevate your writing. Markdown can do all these things (everything in this wiki is made using Markdown) and even more! However, instead of selecting changes to make to your text like you do in the top ribbon of options like in Word, Markdown lets you write out in plain text how you want your content to appear. Then the website interprets what you want from the formatting surrounding what you wrote and then tells the web browser what to display. This means we have a lot more options than just making something bold or making a list. We can embed links, images, gifs, dynamic diagrams, and so much more. 
+... that can make your work stand out and elevate your writing. Markdown can do all these things (everything in this wiki is made using Markdown) and even more! However, instead of selecting changes to make to your text like you do in the top ribbon of options like in Word, Markdown lets you write out in plain text how you want your content to appear. 
+
+To make the above example appear the way it does I wrote this...
+```markdown
+
+... **bold**, _Italicize_, ~strikethrough~, ...
+- [ ] ...and
+- [ ] even
+- [ ] make
+- [ ] lists ...
+
+```
+
+From here the website interprets what you want from the formatting surrounding what you wrote and then tells the web browser what to display. This means we have a lot more options than just making something bold or making a list. We can embed links, images, gifs, dynamic diagrams, and so much more. 
 
 ## How do I do the Markdown things?
 
