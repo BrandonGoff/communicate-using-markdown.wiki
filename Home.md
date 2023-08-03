@@ -20,7 +20,7 @@ Go ahead and do this now before moving on....
 ### GitHub Projects:
 The main focus of this course is on using Markdown in GitHub, but there are many other very useful features available to us here in GitHub. Again we will be tailoring this course a bit for us all to practice working together as a group so instead of adding files with branches and pull requests we will be using a GitHub project in this repo to share our work.
 
-First, check out the [[What is a GitHub Project?]] page in this wiki to get an idea of what this feature offers us and how we can use it to elevate our communication as a team. This will be the toll we use today to track, share, and review the Markdown everyone makes.
+First, check out the [[What is a GitHub Project?]] page in this wiki to get an idea of what this feature offers us and how we can use it to elevate our communication as a team. This will be the tool we use today to track, share, and review the Markdown everyone makes.
 
 Let's go there now and get familiar with how our project works before continuing...
 
